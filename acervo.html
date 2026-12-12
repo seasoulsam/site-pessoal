@@ -9,9 +9,11 @@
     <link rel="stylesheet" href="/estilos/acervo.css">
 </head>
 <body>
-    <nav class="navbar">
+
+<nav class="navbar">
         <div class="logo"><a href="/index.html">SEASOULSAM</a></div>
         <ul class="nav-links">
+            <li><button type="button" class="btn-voltar" onclick="history.length > 1 ? history.back() : location.href='/index.html'" aria-label="Voltar">←</button></li>
             <li><a href="/acervo.html">Acervo</a></li>
             <li><a href="/sobre.html">Sobre</a></li>
         </ul>
@@ -31,7 +33,7 @@
                     <h3>Escritas</h3>
                 </a>
 
-                <a href="/escritas/desenhos.html" class="card-criacao card-desenhos">
+                <a href="/desenhos/desenhos.html" class="card-criacao card-desenhos">
                     <h3>Desenhos</h3>
                 </a>
             </div>

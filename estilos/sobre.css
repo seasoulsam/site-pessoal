@@ -1,3 +1,10 @@
+.cabecalho-pagina,
+main {
+    width: 100%;
+    max-width: 540px;
+    margin-inline: auto;
+}
+
 .cabecalho-pagina {
     margin-top: 36px;
     margin-bottom: 32px;
@@ -5,16 +12,18 @@
 
 .cabecalho-pagina h1 {
     margin: 0 0 20px 0;
-    font-size: clamp(24px, 5.5vw, 34px);
+    font-size: var(--fonte-h1);
     line-height: 1.15;
+    text-align: center;
 }
 
 .banner-info {
     display: block;
-    width: 100%;
-    max-width: 680px;
-    aspect-ratio: 2 / 1;
-    object-fit: cover;
+    margin-inline: auto;
+    max-width: 100%;
+    max-height: 260px;
+    width: auto;
+    height: auto;
     border: 1px solid #DCDCDC;
     border-radius: 12px;
 }
@@ -23,19 +32,16 @@ main {
     padding-bottom: 64px;
 }
 
-main section {
-    max-width: 680px;
-}
-
 main h2 {
     margin: 0 0 14px 0;
-    font-size: clamp(20px, 4.8vw, 25px);
+    font-size: var(--fonte-h2);
     line-height: 1.2;
+    text-align: center;
 }
 
 main p {
-    margin: 0 0 16px 0;
-    font-size: clamp(16px, 3.8vw, 18px);
+    margin: 0 0 18px 0;
+    font-size: var(--fonte-texto);
     line-height: 1.7;
     color: #222222;
 }
@@ -45,7 +51,5 @@ main p:last-child {
 }
 
 main hr {
-    max-width: 680px;
-    margin-inline: 0;
     margin-block: 36px;
 }

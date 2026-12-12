@@ -5,13 +5,13 @@
 
 .cabecalho-pagina h1 {
     margin: 0 0 8px 0;
-    font-size: clamp(24px, 5.5vw, 34px);
+    font-size: var(--fonte-h1);
     line-height: 1.15;
 }
 
 .cabecalho-pagina p {
     margin: 0;
-    font-size: clamp(14px, 3.6vw, 16px);
+    font-size: var(--fonte-apoio);
     color: #555555;
     line-height: 1.5;
 }
@@ -22,7 +22,7 @@ main {
 
 main h2 {
     margin: 0 0 20px 0;
-    font-size: clamp(20px, 4.8vw, 25px);
+    font-size: var(--fonte-h2);
     line-height: 1.2;
 }
 

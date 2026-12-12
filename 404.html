@@ -9,9 +9,10 @@
     <link rel="stylesheet" href="/estilos/404.css">
 </head>
 <body>
-    <nav class="navbar">
+<nav class="navbar">
         <div class="logo"><a href="/index.html">SEASOULSAM</a></div>
         <ul class="nav-links">
+            <li><button type="button" class="btn-voltar" onclick="history.length > 1 ? history.back() : location.href='/index.html'" aria-label="Voltar">←</button></li>
             <li><a href="/acervo.html">Acervo</a></li>
             <li><a href="/sobre.html">Sobre</a></li>
         </ul>
@@ -20,7 +21,6 @@
     <main>
         <h1>Ops! A página que você tentou acessar não existe.</h1>
         <p>Talvez eu ainda esteja atualizando ou refazendo essa parte do site. <br> Se você acha que essa página deveria existir, tente me avisar em alguma das minhas redes sociais.</p>
-        <a href="/index.html" class="voltar">← Voltar para o início</a>
     </main>
 
     <img src="/arquivos/imgs/404-lain.jpg" alt="" class="img-404">

@@ -1,19 +1,19 @@
 main {
     margin-top: clamp(40px, 8vh, 80px);
     padding-bottom: clamp(180px, 35vw, 240px);
+    text-align: center;
 }
 
 main h1 {
     margin: 0 0 16px 0;
-    max-width: 580px;
-    font-size: clamp(24px, 5.5vw, 34px);
+    font-size: var(--fonte-h1);
     line-height: 1.2;
 }
 
 main p {
-    margin: 0 0 24px 0;
+    margin: 0 auto 24px auto;
     max-width: 520px;
-    font-size: clamp(15px, 3.8vw, 17px);
+    font-size: var(--fonte-apoio);
     line-height: 1.6;
     color: #333333;
 }

@@ -30,8 +30,31 @@
     font-display: swap;
 }
 
+:root {
+    --fonte-h1: clamp(28px, 6vw, 38px);
+    --fonte-h2: clamp(22px, 5vw, 27px);
+    --fonte-texto: clamp(18px, 4.2vw, 20px);
+    --fonte-apoio: clamp(15px, 3.6vw, 17px);
+}
+
 * {
     box-sizing: border-box;
+}
+
+/* Coluna padrão estilo editorial para o conteúdo das páginas */
+.cabecalho-pagina,
+main {
+    width: 100%;
+    max-width: 680px;
+    margin-inline: auto;
+}
+
+.cabecalho-pagina {
+    text-align: center;
+}
+
+main h2 {
+    text-align: center;
 }
 
 body {
@@ -88,4 +111,21 @@ hr {
 
 .nav-links a:hover {
     text-decoration: underline;
+}
+
+.btn-voltar {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    line-height: 1;
+    opacity: 0.75;
+    transition: opacity 0.15s ease;
+}
+
+.btn-voltar:hover {
+    opacity: 1;
 }

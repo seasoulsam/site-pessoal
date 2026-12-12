@@ -68,33 +68,38 @@ header blockquote {
     height: clamp(15px, 4vw, 18px);
 }
 
-/* CONTEÚDO PRINCIPAL */
+/* CONTEÚDO PRINCIPAL: DUAS COLUNAS LADO A LADO */
 main {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+    align-items: start;
+    margin-top: 40px;
     padding-bottom: 48px;
 }
 
-main section {
-    margin-block: 44px;
+main hr {
+    display: none;
 }
 
-main section:first-child {
-    margin-top: 0;
+main section {
+    margin: 0;
 }
 
 main h2 {
     margin: 0 0 20px 0;
-    font-size: clamp(20px, 4.8vw, 25px);
+    font-size: var(--fonte-h2);
     line-height: 1.2;
 }
 
-/* CARDS COMPACTOS DO ACERVO */
+/* CARDS COMPACTOS DO ACERVO (COLUNA ESQUERDA) */
 .card-acervo {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    column-gap: 16px;
+    column-gap: 12px;
     row-gap: 4px;
     align-items: center;
-    padding: 14px 18px;
+    padding: 14px 16px;
     margin-bottom: 10px;
     background-color: #FFFFFF;
     border: 1px solid #DCDCDC;
@@ -147,7 +152,7 @@ main h2 {
     border-radius: 999px;
 }
 
-/* PENSAMENTOS (TEXTO PURO) */
+/* PENSAMENTOS (COLUNA DIREITA) */
 .pensamento {
     margin-bottom: 24px;
 }
@@ -161,7 +166,27 @@ main h2 {
 
 .pensamento p {
     margin: 0;
-    font-size: clamp(14px, 3.6vw, 16px);
+    font-size: var(--fonte-apoio);
     line-height: 1.6;
     color: #222222;
+}
+
+/* NO CELULAR: VOLTA A EMPILHAR */
+@media (max-width: 620px) {
+    main {
+        grid-template-columns: 1fr;
+        margin-top: 0;
+    }
+
+    main hr {
+        display: block;
+    }
+
+    main section {
+        margin-block: 36px;
+    }
+
+    main section:first-child {
+        margin-top: 0;
+    }
 }
