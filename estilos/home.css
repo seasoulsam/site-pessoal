@@ -35,7 +35,7 @@ header h1 {
 
 header blockquote {
     margin: 0 0 16px 0;
-    font-size: clamp(11px, 2.8vw, 16px);
+    font-size: clamp(14.5px, 3.8vw, 16.5px);
     color: #333333;
     line-height: 1.5;
 }
