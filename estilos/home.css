@@ -35,7 +35,6 @@ header h1 {
 
 header blockquote {
     margin: 0 0 16px 0;
-    max-width: 17ch;
     font-size: clamp(14.5px, 3.8vw, 16.5px);
     color: #333333;
     line-height: 1.5;
@@ -93,7 +92,7 @@ main h2 {
     line-height: 1.2;
 }
 
-/* CARDS COMPACTOS DO ACERVO (COLUNA ESQUERDA) */
+/* CARDS DO ACERVO (COLUNA ESQUERDA) */
 .card-acervo {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
