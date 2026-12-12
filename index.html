@@ -4,17 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SAM</title>
-    <link rel="stylesheet" href="estilos/principal.css">
-    <link rel="stylesheet" href="estilos/global.css">
+    <link rel="icon" type="image/svg+xml" href="/arquivos/svgs/globe2.svg">
+    <link rel="stylesheet" href="/estilos/global.css">
+    <link rel="stylesheet" href="/estilos/home.css">
 </head>
 <body>
-    <p>[home] [escritas] [posts] [sobre]</p> <!-- PREVIEW DO QUÊ SEŔA A NAVBAR -->
-    <h1>SAM (@seasoulsam)</h1>
-    <blockquote><i>"Agora eu me lembro... <br> Na verdade, eu não sou uma sombra. <br> Eu me originei do mar das almas humanas. <br> Eu sou tu, e tu és eu..."</i></blockquote> 
-
+    <nav class="navbar">
+            <div class="logo"><a href="/index.html">SEASOULSAM</a></div>
+            <ul class="nav-links">
+                <li><a href="/acervo.html">Acervo</a></li>
+                <li><a href="/sobre.html">Sobre</a></li>
+            </ul>
+    </nav>
+    <header>
+        <img src="/arquivos/imgs/avatar.jpg" alt="foto de perfil do site">
+        <h1>SAM</h1>
+        <blockquote><i>"Agora eu me lembro... <br> Na verdade, eu não sou uma sombra. <br> Eu me originei do mar das almas humanas. <br> Eu sou tu, e tu és eu..."</i></blockquote> 
+        <ul class="icones">
+            <li><a href="https://www.youtube.com/@seasoulsam" aria-label="YouTube"><img src="/arquivos/svgs/youtube.svg" alt="ícone do youtube"></a></li>
+            <li><a href="https://www.last.fm/pt/user/samievski" aria-label="Last.fm"><img src="/arquivos/svgs/lastdotfm.svg" alt="ícone do last.fm"></a></li>
+            <li><a href="https://letterboxd.com/seasoulsam/watchlist/" aria-label="Letterboxd"><img src="/arquivos/svgs/letterboxd.svg" alt="ícone do letterboxd"></a></li>
+        </ul>
+    </header>
     <hr> <!-- (COMEÇO DO SITE A PARTIR DAQUI)-->
-    <a href="/escritas/ensaios/modelo-ensaio.html">teste</a>
-    
-    
+    <main>
+        <section>
+            <h2>Atualizações do Acervo</h2>
+
+            <article class="card-acervo">
+                <h3><a href="/escritas/ensaios/seu-ensaio.html">Arcane: Traumas e Superação</a></h3>
+                <time datetime="2026-12-12">12 de dezembro de 2026</time>
+                <ul class="tags">
+                    <li>ensaio</li>
+                </ul>
+            </article>
+
+            <article class="card-acervo">
+                <h3><a href="/escritas/desenhos/seu-desenho.html">Silent Hill 2: Memórias</a></h3>
+                <time datetime="2026-12-08">08 de dezembro de 2026</time>
+                <ul class="tags">
+                    <li>desenho</li>
+                </ul>
+            </article>
+        </section>
+
+        <section>
+            <h2>Pensamentos</h2>
+
+            <article class="pensamento">
+                <time datetime="2026-12-12T11:25">12/12/2026 · 11:25</time>
+                <p>Coloquei o site no ar com uma estrutura mais simples e reuni tudo na página inicial.</p>
+            </article>
+
+            <article class="pensamento">
+                <time datetime="2026-12-05T22:10">05/12/2026 · 22:10</time>
+                <p>Nota curta, pensamento solto ou aviso sobre algo que estou lendo ou desenhando.</p>
+            </article>
+        </section>
+    </main>
+
 </body>
 </html>

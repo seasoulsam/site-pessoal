@@ -1,0 +1,110 @@
+.cabecalho-pagina {
+    margin-top: 36px;
+    margin-bottom: 32px;
+}
+
+.cabecalho-pagina h1 {
+    margin: 0 0 8px 0;
+    font-size: clamp(24px, 5.5vw, 34px);
+    line-height: 1.15;
+}
+
+.cabecalho-pagina p {
+    margin: 0;
+    font-size: clamp(14px, 3.6vw, 16px);
+    color: #555555;
+    line-height: 1.5;
+}
+
+main {
+    padding-bottom: 56px;
+}
+
+main h2 {
+    margin: 0 0 20px 0;
+    font-size: clamp(20px, 4.8vw, 25px);
+    line-height: 1.2;
+}
+
+/* CRIAÇÕES (CARDS COM IMAGEM DE FUNDO) */
+.grade-criacoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.card-criacao {
+    display: flex;
+    align-items: flex-end;
+    min-height: clamp(140px, 22vw, 180px);
+    padding: 20px 22px;
+    background-color: #222222;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #DCDCDC;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #FFFFFF;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.card-criacao:hover {
+    border-color: #111111;
+    transform: translateY(-2px);
+}
+
+.card-criacao h3 {
+    margin: 0;
+    font-size: clamp(19px, 4.4vw, 23px);
+    font-weight: 700;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.65);
+}
+
+.card-escritas {
+    background-image:
+        linear-gradient(to top, rgba(17, 17, 17, 0.78), rgba(17, 17, 17, 0.2)),
+        url('/arquivos/imgs/bg-escritas.jpg');
+}
+
+.card-desenhos {
+    background-image:
+        linear-gradient(to top, rgba(17, 17, 17, 0.78), rgba(17, 17, 17, 0.2)),
+        url('/arquivos/imgs/bg-desenhos.jpg');
+}
+
+/* MÍDIAS (CARDS COMPACTOS COM ÍCONE À ESQUERDA) */
+.grade-midias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.card-midia {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #DCDCDC;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #111111;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.card-midia:hover {
+    border-color: #111111;
+    background-color: #FAFAFA;
+}
+
+.card-midia img {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+.card-midia h3 {
+    margin: 0;
+    font-size: clamp(16px, 3.8vw, 18px);
+    font-weight: 600;
+}

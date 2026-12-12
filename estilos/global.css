@@ -1,0 +1,91 @@
+@font-face {
+    font-family: 'Newsreader';
+    src: url('/arquivos/fonts/newsreader-latin-400-normal.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Newsreader';
+    src: url('/arquivos/fonts/newsreader-latin-400-italic.woff2') format('woff2');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Newsreader';
+    src: url('/arquivos/fonts/newsreader-latin-600-normal.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Newsreader';
+    src: url('/arquivos/fonts/newsreader-latin-700-normal.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F7F7F7;
+    color: #111111;
+    font-family: 'Newsreader', Georgia, serif;
+}
+
+body > :not(.navbar) {
+    width: calc(100% - clamp(32px, 12vw, 240px));
+    max-width: 1120px;
+    margin-inline: auto;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #DCDCDC;
+    margin-block: 36px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #111111;
+    color: #FFFFFF;
+    padding: 18px clamp(16px, 4vw, 32px);
+    gap: 16px;
+}
+
+.logo a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: clamp(16px, 4.2vw, 20px);
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: clamp(16px, 4vw, 28px);
+    margin: 0;
+    padding: 0;
+    font-size: clamp(14px, 3.6vw, 16px);
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}

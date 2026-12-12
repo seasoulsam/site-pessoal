@@ -1,0 +1,45 @@
+main {
+    margin-top: clamp(40px, 8vh, 80px);
+    padding-bottom: clamp(180px, 35vw, 240px);
+}
+
+main h1 {
+    margin: 0 0 16px 0;
+    max-width: 580px;
+    font-size: clamp(24px, 5.5vw, 34px);
+    line-height: 1.2;
+}
+
+main p {
+    margin: 0 0 24px 0;
+    max-width: 520px;
+    font-size: clamp(15px, 3.8vw, 17px);
+    line-height: 1.6;
+    color: #333333;
+}
+
+.voltar {
+    display: inline-block;
+    color: #111111;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #111111;
+    padding-bottom: 2px;
+}
+
+.voltar:hover {
+    opacity: 0.7;
+}
+
+body > img.img-404 {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: clamp(145px, 22vw, 230px);
+    max-width: none;
+    margin: 0;
+    height: auto;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    user-select: none;
+}

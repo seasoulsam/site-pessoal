@@ -1,0 +1,119 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('/arquivos/fonts/inter-latin-400-normal.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('/arquivos/fonts/inter-latin-600-normal.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('/arquivos/fonts/inter-latin-700-normal.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+.cabecalho-pagina,
+main {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.cabecalho-pagina {
+    margin-top: 36px;
+    margin-bottom: 36px;
+}
+
+.voltar {
+    display: inline-block;
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #555555;
+    text-decoration: none;
+}
+
+.voltar:hover {
+    color: #111111;
+    text-decoration: underline;
+}
+
+.cabecalho-pagina h1 {
+    margin: 0 0 8px 0;
+    font-size: clamp(24px, 5.5vw, 34px);
+    line-height: 1.15;
+}
+
+.cabecalho-pagina p {
+    margin: 0;
+    font-size: clamp(14px, 3.6vw, 16px);
+    color: #555555;
+    line-height: 1.5;
+}
+
+main {
+    padding-bottom: 56px;
+}
+
+/* BLOCO DE CADA ANO */
+.bloco-ano h2 {
+    margin: 0 0 4px 0;
+    font-size: clamp(22px, 5vw, 28px);
+    line-height: 1.15;
+}
+
+.contagem {
+    margin: 0 0 20px 0;
+    font-size: clamp(14px, 3.5vw, 16px);
+    color: #555555;
+}
+
+/* TABELA RESPONSIVA */
+.tabela-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background-color: #FFFFFF;
+    border: 1px solid #DCDCDC;
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: clamp(13.5px, 3.4vw, 15px);
+}
+
+thead th {
+    padding: 14px 18px;
+    font-weight: 700;
+    color: #111111;
+    border-bottom: 1px solid #DCDCDC;
+    white-space: nowrap;
+}
+
+tbody td {
+    padding: 12px 18px;
+    color: #222222;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: #FAFAFA;
+}
+
+/* Separador entre anos aproveita o hr do global.css */
+main hr {
+    margin-block: 44px;
+}
