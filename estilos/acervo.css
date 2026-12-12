@@ -28,19 +28,23 @@ main h2 {
 
 /* CRIAÇÕES (CARDS COM IMAGEM DE FUNDO) */
 .grade-criacoes {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 16px;
 }
 
 .card-criacao {
     display: flex;
     align-items: flex-end;
-    min-height: clamp(140px, 22vw, 180px);
+    width: 100%;
+    max-width: 332px;
+    aspect-ratio: 16 / 9;
     padding: 20px 22px;
     background-color: #222222;
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     border: 1px solid #DCDCDC;
     border-radius: 12px;
     text-decoration: none;
