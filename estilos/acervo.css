@@ -28,9 +28,8 @@ main h2 {
 
 /* CRIAÇÕES (CARDS COM IMAGEM DE FUNDO) */
 .grade-criacoes {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 16px;
 }
 
@@ -38,8 +37,7 @@ main h2 {
     display: flex;
     align-items: flex-end;
     width: 100%;
-    max-width: 332px;
-    aspect-ratio: 16 / 9;
+    height: 185px;
     padding: 20px 22px;
     background-color: #222222;
     background-size: cover;

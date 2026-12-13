@@ -3,11 +3,13 @@ main {
     width: 100%;
     max-width: 540px;
     margin-inline: auto;
+    text-align: left;
 }
 
 .cabecalho-pagina {
     margin-top: 36px;
     margin-bottom: 32px;
+    text-align: center;
 }
 
 .cabecalho-pagina h1 {
@@ -44,6 +46,7 @@ main p {
     font-size: var(--fonte-texto);
     line-height: 1.7;
     color: #222222;
+    text-align: left;
 }
 
 main p:last-child {

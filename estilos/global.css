@@ -47,14 +47,7 @@ main {
     width: 100%;
     max-width: 680px;
     margin-inline: auto;
-}
-
-.cabecalho-pagina {
-    text-align: center;
-}
-
-main h2 {
-    text-align: center;
+    text-align: left;
 }
 
 body {
