@@ -1,14 +1,12 @@
+/* CABEÇALHO PURO NA PÁGINA (SEM CARD) */
 header {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    column-gap: clamp(12px, 3vw, 30px);
+    column-gap: clamp(16px, 4vw, 36px);
     align-items: center;
-    margin-top: 32px;
+    margin-top: 40px;
     margin-bottom: 0;
-    padding: clamp(16px, 3.8vw, 30px);
-    background-color: #FFFFFF;
-    border: 1px solid #DCDCDC;
-    border-radius: 12px;
+    padding: 0;
 }
 
 header h1,
@@ -20,24 +18,25 @@ header .icones {
 header > img {
     grid-column: 2;
     grid-row: 1 / 4;
-    width: clamp(88px, 25vw, 180px);
+    width: clamp(96px, 24vw, 175px);
     max-width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
     border-radius: 12px;
+    mix-blend-mode: multiply;
 }
 
 header h1 {
     margin: 0 0 10px 0;
-    font-size: clamp(22px, 5.5vw, 32px);
+    font-size: clamp(26px, 6vw, 36px);
     line-height: 1.15;
 }
 
 header blockquote {
-    margin: 0 0 16px 0;
-    font-size: clamp(14.5px, 3.8vw, 16.5px);
+    margin: 0 0 18px 0;
+    font-size: clamp(15px, 3.8vw, 17px);
     color: #333333;
-    line-height: 1.5;
+    line-height: 1.55;
 }
 
 .icones {
@@ -52,15 +51,17 @@ header blockquote {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: clamp(32px, 8vw, 38px);
-    height: clamp(32px, 8vw, 38px);
+    width: clamp(34px, 8vw, 38px);
+    height: clamp(34px, 8vw, 38px);
+    background-color: #FAFAFA;
     border: 1px solid #DCDCDC;
     border-radius: 50%;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .icones a:hover {
     border-color: #111111;
-    background-color: #F5F5F5;
+    background-color: #EFEFEF;
 }
 
 .icones img {
@@ -68,14 +69,64 @@ header blockquote {
     height: clamp(15px, 4vw, 18px);
 }
 
+/* ÚNICO CARD DA HOME: DESTAQUE DO ACERVO */
+.destaque-acervo {
+    margin: 0;
+}
+
+.card-destaque {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 18px;
+    background-color: #FAFAFA;
+    border: 1px solid #DCDCDC;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #111111;
+    transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+}
+
+.card-destaque:hover {
+    border-color: #111111;
+    background-color: #F2F2F2;
+    transform: translateY(-1px);
+}
+
+.card-destaque h2 {
+    margin: 0 0 3px 0;
+    font-size: clamp(18px, 4.2vw, 21px);
+    line-height: 1.2;
+}
+
+.card-destaque p {
+    margin: 0;
+    font-size: clamp(14px, 3.4vw, 15.5px);
+    line-height: 1.45;
+    color: #444444;
+}
+
+.card-destaque-seta {
+    font-size: 19px;
+    color: #555555;
+    flex-shrink: 0;
+    transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.card-destaque:hover .card-destaque-seta {
+    color: #111111;
+    transform: translateX(4px);
+}
+
 /* CONTEÚDO PRINCIPAL: DUAS COLUNAS LADO A LADO */
 main {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 32px;
+    column-gap: 40px;
     align-items: start;
-    margin-top: 40px;
-    padding-bottom: 48px;
+    margin-top: 0;
+    padding-bottom: 56px;
 }
 
 main hr {
@@ -92,18 +143,22 @@ main h2 {
     line-height: 1.2;
 }
 
-/* CARDS DO ACERVO (COLUNA ESQUERDA) */
+/* NOVIDADES EM LISTA LIMPA (SEM CARD, COM DIVISÓRIA ENTRE ITENS) */
 .card-acervo {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     column-gap: 12px;
     row-gap: 4px;
     align-items: center;
-    padding: 14px 16px;
-    margin-bottom: 10px;
-    background-color: #FFFFFF;
-    border: 1px solid #DCDCDC;
-    border-radius: 10px;
+    padding: 12px 0;
+}
+
+.card-acervo:first-of-type {
+    padding-top: 2px;
+}
+
+.card-acervo + .card-acervo {
+    border-top: 1px solid #E0E0E0;
 }
 
 .card-acervo h3,
@@ -113,7 +168,7 @@ main h2 {
 
 .card-acervo h3 {
     margin: 0;
-    font-size: clamp(14px, 3.5vw, 16px);
+    font-size: clamp(15px, 3.6vw, 17px);
     font-weight: 600;
 }
 
@@ -124,10 +179,11 @@ main h2 {
 
 .card-acervo h3 a:hover {
     text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 .card-acervo time {
-    font-size: 12px;
+    font-size: 13px;
     color: #666666;
 }
 
@@ -146,8 +202,8 @@ main h2 {
 .tags li {
     font-size: 11px;
     color: #444444;
-    background-color: #F4F4F4;
-    border: 1px solid #E2E2E2;
+    background-color: #EFEFEF;
+    border: 1px solid #DCDCDC;
     padding: 2px 9px;
     border-radius: 999px;
 }
@@ -175,7 +231,7 @@ main h2 {
 @media (max-width: 620px) {
     main {
         grid-template-columns: 1fr;
-        margin-top: 0;
+        row-gap: 36px;
     }
 
     main hr {
@@ -183,10 +239,6 @@ main h2 {
     }
 
     main section {
-        margin-block: 36px;
-    }
-
-    main section:first-child {
-        margin-top: 0;
+        margin-block: 0;
     }
 }
